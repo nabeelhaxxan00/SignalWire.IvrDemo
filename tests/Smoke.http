@@ -1,0 +1,15 @@
+### health
+GET http://localhost:5000/healthz
+
+### ivr GET (Execute SWML)
+GET http://localhost:5000/voice/ivr
+X-Forwarded-Proto: https
+X-Forwarded-Host: test.ngrok.app
+
+### ivr POST (Gather input)
+POST http://localhost:5000/voice/ivr
+Content-Type: application/x-www-form-urlencoded
+X-Forwarded-Proto: https
+X-Forwarded-Host: test.ngrok.app
+
+Digits=1
